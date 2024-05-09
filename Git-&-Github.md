@@ -49,9 +49,17 @@ fetch + merge
 
 Remote에 branch의 commit을 Local에 적용합니다. 
 
+### add
+
+stage에 변경된 파일을 추가
+
+### commit 
+
+stage의 내용을 branch에 반영
+
 ### push
 
-branch의 변경 사항을 
+branch의 변경 사항을 remote 서버에 전달
 
 ## branch
 
