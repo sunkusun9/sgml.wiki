@@ -95,6 +95,16 @@ git branch [branch name]
 git checkout [branch name] 
 ```
 
+- Local branch에서 main branch 에 새로 추가된 내용을 반영
+
+```
+git check [branch name]
+
+git pull origin main
+
+git merge main 
+```
+
 - local branch 삭제
 
 ```
