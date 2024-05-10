@@ -67,7 +67,17 @@ git commit -m "코밋메세지"
 
 ### push
 
-branch의 변경 사항을 remote 서버에 전달
+branch의 변경 사항을 remote 서버에 전달. 
+
+```
+git push
+```
+
+
+매번 인증 정보를 입력하지 않도록 하기 위해, GNOME keyring을 통해 인증 정보를 기억하도록 할 수 있습니다.
+```
+git config --global credential.helper manager
+```
 
 ## branch
 
