@@ -71,6 +71,12 @@ stage의 내용을 branch에 반영
 git commit -m "코밋메세지"
 ```
 
+stage의 내용 초기화 
+
+```
+git reset
+```
+
 ### push
 
 branch의 변경 사항을 remote 서버에 전달. 
