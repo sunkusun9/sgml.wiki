@@ -77,22 +77,29 @@ branch의 변경 사항을 remote 서버에 전달
 
 ### 관련 명령
 
+- 현재 branch를 보여 줍니다.
+
 ```
 git branch
 ```
-현재 branch를 보여 줍니다.
+
+- branch를 생성합니다.
 
 ```
 git branch [branch name]
 ```
 
-branch를 생성합니다.
+- 현재 작업 브랜치를 변경합니다.
 
 ```
 git checkout [branch name] 
 ```
 
-현재 작업 브랜치를 변경합니다.
+- local branch 삭제
+
+```
+git branch -d [branch name]
+```
 
 
 생각 branch를 관리하는 방안을 연구할 필요가 있어 조사해봅니다.
@@ -140,7 +147,9 @@ branch에 대한 개념을 파악하여 정리할 필요가 있는데,
 
 branch에서 개발을 완료하면 pull request를 통해 main branch에 반영할 수 있도록 git 관리자에게 요청을 남길 수 있습니다.
 
-git 관리자는 pull request를 받으면 승인을 여부를 정할 수 있고, 승인하게 되면 main 브랜치에 반영됩니다. ㅇ
+git 관리자는 pull request를 받으면 승인을 여부를 정할 수 있고, 승인하게 되면 main 브랜치에 반영됩니다. 
+
+반영 후에는 git branch를 삭제할 수 있도록 버튼이 생깁니다. 작업 사항이 제대로 반영이 되었다면 삭제하면 됩니다. 
 
 이 과정에서 소스 코드 리뷰 과정을 포함할 수 있고 담당자를 정할 수가 있습니다. 이 기능을 살펴볼 필요가 있겠어요.
 
