@@ -53,9 +53,17 @@ Remote에 branch의 commit을 Local에 적용합니다.
 
 stage에 변경된 파일을 추가
 
+```
+git add {파일명}
+```
+
 ### commit 
 
 stage의 내용을 branch에 반영
+
+```
+git commit -m "코밋메세지"
+```
 
 ### push
 
@@ -129,6 +137,12 @@ Assignee라는 기능이 있어 이슈에 대한 담당자를 지정할 수 있�
 branch에 대한 개념을 파악하여 정리할 필요가 있는데,
 
 일단 임의로 branch를 만들어 Issue에 assignee가 되어 Issue를 처리해봅니다.
+
+branch에서 개발을 완료하면 pull request를 통해 main branch에 반영할 수 있도록 git 관리자에게 요청을 남길 수 있습니다.
+
+git 관리자는 pull request를 받으면 승인을 여부를 정할 수 있고, 승인하게 되면 main 브랜치에 반영됩니다. ㅇ
+
+이 과정에서 소스 코드 리뷰 과정을 포함할 수 있고 담당자를 정할 수가 있습니다. 이 기능을 살펴볼 필요가 있겠어요.
 
 
 # Wiki
