@@ -57,6 +57,12 @@ stage에 변경된 파일을 추가
 git add {파일명}
 ```
 
+모든 변경 사항 stage에 추가
+
+```
+git add -A 
+```
+
 ### commit 
 
 stage의 내용을 branch에 반영
