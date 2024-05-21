@@ -76,6 +76,11 @@ stage의 내용 초기화
 ```
 git reset
 ```
+stage의 내용 조회
+
+```
+git status
+```
 
 ### push
 
@@ -120,7 +125,7 @@ git checkout [branch name]
 - Local branch에서 main branch 에 새로 추가된 내용을 반영
 
 ```
-git check [branch name]
+git checkout [branch name]
 
 git pull origin main
 
