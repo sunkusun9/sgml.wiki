@@ -96,7 +96,7 @@ git push
 git config --global credential.helper manager
 ```
 
-## branch
+## Branch
 
 독립적인 작업 공간이 쏙 들어오는 정의로 파악됩니다. 
 
