@@ -37,6 +37,12 @@ branch의 변경 사항을 가져옵니다.
 
 변경된 내용를 가져올 뿐 내가 작업하는 내용에는 반영하지 않습니다. 
 
+**-p, --prune**  옵션: 원격브랜치에서 삭제된 브랜치르 로컬에서도 삭제합니다.
+
+```
+git fetch -p
+```
+
 ### merge
 
 fetch를 통해 내려 받은 변경 사항을 반영할 때, 충돌이 있을 경우 merge 과정이 필요합니다. 
@@ -108,6 +114,12 @@ git config --global credential.helper manager
 
 ```
 git branch
+```
+
+**-a, --all**: 리모트를 포함한 모든 브랜치를 보여 줍니다.
+
+```
+git branch -a
 ```
 
 - branch를 생성합니다.
