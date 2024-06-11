@@ -55,6 +55,12 @@ fetch + merge
 
 Remote에 branch의 commit을 Local에 적용합니다. 
 
+### diff
+
+현재 branch의 변경 사항을 나열합니다.
+
+--name-only: 이름만 출력합니다.
+
 ### add
 
 stage에 변경된 파일을 추가
