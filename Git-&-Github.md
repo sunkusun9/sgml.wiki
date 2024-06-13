@@ -210,6 +210,15 @@ branch에 대한 개념을 파악하여 정리할 필요가 있는데,
 
 이 과정에서 소스 코드 리뷰 과정을 포함할 수 있고 담당자를 정할 수가 있습니다. 이 기능을 살펴볼 필요가 있겠어요.
 
+# Personal access tokens
+
+git에서 권한이 필요한 작업을 할 때의 인증 토큰입니다.. 
+
+Setting > Developer Settings에서 설정할 수 있습니다.
+
+토큰으로 할 수 있는 작업 또한 지정할 수 있습니다. 
+
+> Private Repository에서 clone이 되지 않았을 때 repo 권한을 부여 해주면 해결할 수 있었습니다.
 
 # Rule
 
