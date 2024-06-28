@@ -150,6 +150,12 @@ git pull origin main
 git merge main 
 ```
 
+- 스테이징 되지 않은 변경 사항을 마지막 상태로 되돌립니다.
+
+```
+git checkout -- .
+```
+
 - local branch 삭제
 
 ```
